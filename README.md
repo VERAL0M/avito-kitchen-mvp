@@ -17,6 +17,7 @@ docker compose exec backend alembic upgrade head
 ```
 
 Основной API: `http://localhost:8001/docs`. Проверка линтера: `ruff check src tests`. Тесты: `PYTHONPATH=src pytest tests/unit/domain/test_order.py`.
+<img width="1616" height="849" alt="image" src="https://github.com/user-attachments/assets/65974480-b60f-4381-bb3d-a8a71b7aeaa1" />
 
 ## Проверка
 
